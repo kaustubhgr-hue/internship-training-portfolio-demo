@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fafafa;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+}
+nav ul { display: flex; gap: 20px; list-style: none; }
+nav a { text-decoration: none; color: inherit; }
+.logo { font-weight: 700; }
+
+section { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 2.2rem; margin-bottom: 8px; }
+h2 { margin-bottom: 16px; }
+
+/* The responsive card layout from the roadmap */
+.cards { display: flex; gap: 16px; flex-wrap: wrap; }
+.card {
+  flex: 1 1 200px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+form { display: flex; flex-direction: column; gap: 8px; max-width: 500px; }
+input, textarea { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font: inherit; }
+button { padding: 10px; border: none; border-radius: 4px; background: #222; color: #fff; cursor: pointer; }
+
+footer { text-align: center; padding: 24px; color: #666; }
+
+/* Phone screens (test at 375px) */
+@media (max-width: 600px) {
+  nav { flex-direction: column; gap: 8px; }
+  nav ul { gap: 12px; }
+  h1 { font-size: 1.6rem; }
+}
